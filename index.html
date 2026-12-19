@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Murhaf Orfali — Java &amp; JavaScript Developer in Hamburg</title>
+<meta name="description" content="Portfolio of Murhaf Orfali, Fachinformatiker für Anwendungsentwicklung (IHK) in Hamburg. Java, Spring Boot, JavaScript, HTML and CSS — with live projects and certificates.">
+<link rel="icon" href="img/murhaf-orfali.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<header class="site-header" id="top">
+  <a class="brand" href="#top" aria-label="Murhaf Orfali — home"><span class="brand-mark">MO</span><span class="brand-name">Murhaf Orfali</span></a>
+  <nav class="main-nav" id="mainNav" aria-label="Main">
+    <a href="#about" data-i18n="navAbout">About</a>
+    <a href="#skills" data-i18n="navSkills">Skills</a>
+    <a href="#projects" data-i18n="navProjects">Projects</a>
+    <a href="#certificates" data-i18n="navCerts">Certificates</a>
+    <a href="#journey" data-i18n="navJourney">Journey</a>
+    <a href="#contact" data-i18n="navContact">Contact</a>
+  </nav>
+  <div class="header-actions">
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" data-lang="en" class="active">EN</button>
+      <button type="button" data-lang="de">DE</button>
+      <button type="button" data-lang="ar">عربي</button>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true"><span class="orb orb-1"></span><span class="orb orb-2"></span><span class="grid-lines"></span></div>
+    <div class="hero-inner">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="pulse"></span><span data-i18n="heroEyebrow">Hamburg, Germany · Open to work</span></p>
+        <h1><span data-i18n="heroHi">Hello, I'm</span> <em>Murhaf Orfali</em></h1>
+        <p class="hero-role" data-i18n="heroRole">Fachinformatiker für Anwendungsentwicklung (IHK) — Java &amp; JavaScript developer</p>
+        <p class="hero-lead" data-i18n="heroLead">I build complete web applications: a secure Spring Boot backend, a clean JavaScript frontend, and everything tested, documented and deployed live. Twenty years around IT taught me one thing — software should simply work, for real people.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#projects" data-i18n="heroCtaProjects">See my projects</a>
+          <a class="btn btn-ghost" href="#contact" data-i18n="heroCtaContact">Get in touch</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>Java 21</strong><span>Spring Boot · JWT</span></li>
+          <li><strong data-i18n="statTests">20 tests</strong><span data-i18n="statTestsSub">passing in my main project</span></li>
+          <li><strong>EN · DE · AR</strong><span data-i18n="statLangSub">this site speaks three languages</span></li>
+        </ul>
+      </div>
+      <figure class="hero-photo reveal">
+        <img src="img/murhaf-orfali.jpg" alt="Portrait of Murhaf Orfali" width="800" height="800">
+        <figcaption><strong>Murhaf Orfali</strong><span data-i18n="photoCaption">Application developer · Hamburg</span></figcaption>
+      </figure>
+    </div>
+    <a class="scroll-hint" href="#about" aria-label="Scroll down">↓</a>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <p class="section-eyebrow reveal" data-i18n="aboutEyebrow">About me</p>
+      <h2 class="reveal" data-i18n="aboutTitle">From IT support in Damascus to software development in Hamburg</h2>
+      <div class="about-grid">
+        <div class="reveal">
+          <p data-i18n="aboutP1">My path into software was not a straight line — and that is my strength. I spent years in IT system administration and support in Damascus, learning how real users, networks and servers behave when things go wrong. In Germany I rebuilt my career step by step: web development training at DCI, the IHK-certified retraining as Fachinformatiker für Anwendungsentwicklung at BBQ Hamburg with a long internship at ADACTUS, and most recently an intensive Java Development Bootcamp at neue Fische.</p>
+          <p data-i18n="aboutP2">Today I focus on Java with Spring Boot and modern JavaScript. I care about honest engineering: real authentication instead of a fake login button, tests instead of hope, documentation in three languages, and projects that are actually online for you to try.</p>
+        </div>
+        <aside class="about-card reveal">
+          <h3 data-i18n="factsTitle">At a glance</h3>
+          <dl>
+            <div><dt data-i18n="factLocation">Location</dt><dd>Hamburg, Germany</dd></div>
+            <div><dt data-i18n="factFocus">Focus</dt><dd>Java · Spring Boot · JavaScript</dd></div>
+            <div><dt data-i18n="factQual">Qualification</dt><dd>Fachinformatiker für Anwendungsentwicklung (IHK)</dd></div>
+            <div><dt data-i18n="factLang">Languages</dt><dd data-i18n="factLangVal">Arabic (native) · German B2 · English B2</dd></div>
+            <div><dt data-i18n="factWays">Ways of working</dt><dd>Git &amp; GitHub · Scrum · Jira · Docker</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section section-alt" id="skills">
+    <div class="wrap">
+      <p class="section-eyebrow reveal" data-i18n="skillsEyebrow">Skills</p>
+      <h2 class="reveal" data-i18n="skillsTitle">What I work with — honestly rated</h2>
+      <div class="skills-grid">
+        <article class="skill-card reveal"><h3>☕ Java &amp; Spring Boot</h3><p data-i18n="skillJava">REST APIs, Spring Security with JWT, BCrypt password hashing, validation, JUnit tests, Maven, MongoDB.</p><div class="meter"><span style="--w:85%"></span></div></article>
+        <article class="skill-card reveal"><h3>⚡ JavaScript, HTML &amp; CSS</h3><p data-i18n="skillJs">Responsive interfaces, vanilla JS and React basics, accessibility, RTL layouts, EN/DE/AR language switchers.</p><div class="meter"><span style="--w:80%"></span></div></article>
+        <article class="skill-card reveal"><h3>🗄️ <span data-i18n="skillDataTitle">Data &amp; Tools</span></h3><p data-i18n="skillData">MySQL, MariaDB, MongoDB, Docker, Git &amp; GitHub, Jira, Scrum, Windows &amp; Linux servers and networks.</p><div class="meter"><span style="--w:75%"></span></div></article>
+        <article class="skill-card reveal"><h3>🌱 <span data-i18n="skillGrowTitle">Growing</span></h3><p data-i18n="skillGrow">PHP, TypeScript and React are at a basic level — I say so openly and improve them project by project.</p><div class="meter"><span style="--w:45%"></span></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="wrap">
+      <p class="section-eyebrow reveal" data-i18n="projectsEyebrow">Projects</p>
+      <h2 class="reveal" data-i18n="projectsTitle">Real projects, live on the internet</h2>
+      <div class="projects-grid">
+        <article class="project-card featured reveal">
+          <div class="project-media project-media-code" aria-hidden="true"><code>POST /api/login<br>→ JWT · Spring Security<br>20 tests ✓</code></div>
+          <div class="project-body">
+            <p class="project-tag" data-i18n="tagMain">Main project · Full-stack</p>
+            <h3>Job Application Tracker</h3>
+            <p data-i18n="projTracker">Manage job applications with real registration and login, BCrypt-hashed passwords, JWT-secured REST API, calendar view and EN/DE/AR interface. Java 21, Spring Boot, MongoDB, React/TypeScript — deployed live on Render.</p>
+            <p class="project-links"><a class="btn btn-primary btn-sm" href="https://job-application-tracker-ql55.onrender.com" target="_blank" rel="noopener" data-i18n="liveDemo">Live demo</a> <a class="btn btn-ghost btn-sm" href="https://github.com/Murhaf2211/job-application-tracker" target="_blank" rel="noopener">GitHub</a></p>
+            <p class="project-note" data-i18n="coldStart">Free hosting: the first load can take up to a minute (cold start).</p>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-media"><img src="img/project-mn-food.jpg" alt="Screenshot of the MN Food website" loading="lazy"></div>
+          <div class="project-body">
+            <p class="project-tag" data-i18n="tagWeb">Website · HTML/CSS/JS</p>
+            <h3>MN Food</h3>
+            <p data-i18n="projMn">Responsive one-page site for a food-subscription service with sticky navigation, mobile menu, validated demo form and EN/DE/AR language switcher with RTL.</p>
+            <p class="project-links"><a class="btn btn-primary btn-sm" href="https://murhaf2211.github.io/MNproject/" target="_blank" rel="noopener" data-i18n="liveDemo">Live demo</a> <a class="btn btn-ghost btn-sm" href="https://github.com/Murhaf2211/MNproject" target="_blank" rel="noopener">GitHub</a></p>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-media"><img src="img/project-al-cham.jpg" alt="Screenshot of the Al-Cham translation office website" loading="lazy"></div>
+          <div class="project-body">
+            <p class="project-tag" data-i18n="tagWeb">Website · HTML/CSS/JS</p>
+            <h3>Al-Cham <span data-i18n="projAlChamName">Translation Office</span></h3>
+            <p data-i18n="projAlCham">Website for a German–Arabic translation office in Bremen: services, contact form with validation, compressed imagery and EN/DE/AR switcher.</p>
+            <p class="project-links"><a class="btn btn-primary btn-sm" href="https://murhaf2211.github.io/al-cham/" target="_blank" rel="noopener" data-i18n="liveDemo">Live demo</a> <a class="btn btn-ghost btn-sm" href="https://github.com/Murhaf2211/al-cham" target="_blank" rel="noopener">GitHub</a></p>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-media project-media-code" aria-hidden="true"><code>Node · Express · MongoDB<br>React · Redux · JWT<br><span data-i18n="inProgress">security hardening in progress</span></code></div>
+          <div class="project-body">
+            <p class="project-tag" data-i18n="tagTeam">Team project · 2019, being modernised</p>
+            <h3>School Management System</h3>
+            <p data-i18n="projSchool">Full-stack school administration with school/trainer/student roles, built in a team with Node, Express, MongoDB and React/Redux. I am currently completing the backend and hardening its security.</p>
+            <p class="project-links"><a class="btn btn-ghost btn-sm" href="https://github.com/Murhaf2211/school_system" target="_blank" rel="noopener">GitHub</a></p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATES -->
+  <section class="section section-alt" id="certificates">
+    <div class="wrap">
+      <p class="section-eyebrow reveal" data-i18n="certsEyebrow">Certificates</p>
+      <h2 class="reveal" data-i18n="certsTitle">Qualifications you can look at</h2>
+      <p class="section-lead reveal" data-i18n="certsLead">Click any certificate to enlarge it. Grouped by relevance — development first, then my IT foundations.</p>
+
+      <h3 class="cert-group reveal" data-i18n="certGroupDev">Software development</h3>
+      <div class="certs-grid">
+        <figure class="cert-card reveal"><button type="button" class="cert-open"><img src="img/certs/neue-fische-java.jpg" alt="Java Developer certificate, neue Fische" loading="lazy"></button><figcaption><strong>Java Developer</strong><span>neue Fische · 2024</span></figcaption></figure>
+        <figure class="cert-card reveal"><button type="button" class="cert-open"><img src="img/certs/bbq-fachinformatiker.jpg" alt="Fachinformatiker für Anwendungsentwicklung certificate, BBQ Hamburg" loading="lazy"></button><figcaption><strong>Fachinformatiker für Anwendungsentwicklung</strong><span>BBQ Hamburg · 2024</span></figcaption></figure>
+        <figure class="cert-card reveal"><button type="button" class="cert-open"><img src="img/certs/dci-web-developer.jpg" alt="Web and software developer certificate, DCI" loading="lazy"></button><figcaption><strong data-i18n="certDci">Web &amp; Software Developer</strong><span>DCI · 2019</span></figcaption></figure>
+      </div>
+
+      <h3 class="cert-group reveal" data-i18n="certGroupWeb">Web technologies</h3>
+      <div class="certs-grid">
+        <figure class="cert-card reveal"><button type="button" class="cert-open"><img src="img/certs/javascript.jpg" alt="JavaScript Level 1 certificate" loading="lazy"></button><figcaption><strong>JavaScript Level 1</strong><span>Cambridge Certification Authority · 2021</span></figcaption></figure>
+        <figure class="cert-card reveal"><button type="button" class="cert-open"><img src="img/certs/html.jpg" alt="HTML Level 1 certificate" loading="lazy"></button><figcaption><strong>HTML Level 1</strong><span>Cambridge Certification Authority · 2021</span></figcaption></figure>
+        <figure class="cert-card reveal"><button type="button" class="cert-open"><img src="img/certs/css.jpg" alt="CSS Level 1 certificate" loading="lazy"></button><figcaption><strong>CSS Level 1</strong><span>Cambridge Certification Authority · 2021</span></figcaption></figure>
+        <figure class="cert-card reveal"><button type="button" class="cert-open"><img src="img/certs/mysql.jpg" alt="MySQL Level 1 certificate" loading="lazy"></button><figcaption><strong>MySQL Level 1</strong><span>Cambridge Certification Authority · 2021</span></figcaption></figure>
+      </div>
+
+      <h3 class="cert-group reveal" data-i18n="certGroupIt">IT foundations</h3>
+      <div class="certs-grid">
+        <figure class="cert-card reveal"><button type="button" class="cert-open"><img src="img/certs/mcdst.jpg" alt="MCDST Microsoft Certified Desktop Support Technician certificate" loading="lazy"></button><figcaption><strong>MCDST</strong><span>Microsoft · New Horizons</span></figcaption></figure>
+        <figure class="cert-card reveal"><button type="button" class="cert-open"><img src="img/certs/network-plus.jpg" alt="CompTIA Network+ certificate" loading="lazy"></button><figcaption><strong>CompTIA Network+</strong><span>New Horizons</span></figcaption></figure>
+        <figure class="cert-card reveal"><button type="button" class="cert-open"><img src="img/certs/a-plus.jpg" alt="CompTIA A+ Core Hardware certificate" loading="lazy"></button><figcaption><strong>CompTIA A+ Core Hardware</strong><span>New Horizons</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section class="section" id="journey">
+    <div class="wrap">
+      <p class="section-eyebrow reveal" data-i18n="journeyEyebrow">Journey</p>
+      <h2 class="reveal" data-i18n="journeyTitle">Experience &amp; education</h2>
+      <ol class="timeline">
+        <li class="reveal"><span class="t-date">2024</span><div><h3 data-i18n="j1t">Java Development Bootcamp — neue Fische</h3><p data-i18n="j1p">Intensive Java programme with 540 hours of programming practice: Java, Spring Boot, REST, databases, testing and agile teamwork.</p></div></li>
+        <li class="reveal"><span class="t-date">2021–2024</span><div><h3 data-i18n="j2t">Fachinformatiker für Anwendungsentwicklung (IHK) — BBQ Hamburg</h3><p data-i18n="j2p">Certified retraining in application development, including a 12-month internship as a developer at ADACTUS / Carlogistik in Hamburg.</p></div></li>
+        <li class="reveal"><span class="t-date">2018–2019</span><div><h3 data-i18n="j3t">Web Developer — DCI</h3><p data-i18n="j3p">Web and software development: HTML, CSS, JavaScript, Node.js, databases and modern frameworks.</p></div></li>
+        <li class="reveal"><span class="t-date">2010–2015</span><div><h3 data-i18n="j4t">IT System Administration — MES GmbH, Damascus</h3><p data-i18n="j4p">Servers, networks and user support in a production environment.</p></div></li>
+        <li class="reveal"><span class="t-date">2005–2010</span><div><h3 data-i18n="j5t">IT Support — Teqaniat, Damascus</h3><p data-i18n="j5p">Hardware, Windows systems and customer support; certified with MCDST, CompTIA Network+ and A+.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section-contact" id="contact">
+    <div class="wrap contact-grid">
+      <div class="reveal">
+        <p class="section-eyebrow" data-i18n="contactEyebrow">Contact</p>
+        <h2 data-i18n="contactTitle">Let's build something that works</h2>
+        <p data-i18n="contactLead">I am looking for a development role in Hamburg or nearby where Java and JavaScript matter. The fastest way to reach me is email — I answer personally.</p>
+        <ul class="contact-links">
+          <li>✉️ <a href="mailto:orfali.murhaf@gmail.com">orfali.murhaf@gmail.com</a></li>
+          <li>💻 <a href="https://github.com/Murhaf2211" target="_blank" rel="noopener">github.com/Murhaf2211</a></li>
+          <li>🔗 <a href="https://www.linkedin.com/in/murhaf-orfali-98050514a" target="_blank" rel="noopener">LinkedIn — Murhaf Orfali</a></li>
+        </ul>
+      </div>
+      <form class="contact-form reveal" id="contactForm" novalidate>
+        <label><span data-i18n="formName">Your name</span><input name="name" required autocomplete="name"></label>
+        <label><span data-i18n="formEmail">Your email</span><input name="email" type="email" required autocomplete="email"></label>
+        <label><span data-i18n="formMsg">Message</span><textarea name="message" rows="4" required></textarea></label>
+        <button class="btn btn-primary" type="submit" data-i18n="formSend">Compose email</button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        <p class="form-note" data-i18n="formNote">This form opens your email app with the message ready — nothing is stored on this site.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>© <span id="year"></span> Murhaf Orfali · Hamburg</p>
+  <p data-i18n="footerNote">Built with HTML, CSS and vanilla JavaScript — EN · DE · AR with RTL.</p>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Certificate">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close">✕</button>
+  <figure><img id="lightboxImg" src="" alt=""><figcaption id="lightboxCaption"></figcaption></figure>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
